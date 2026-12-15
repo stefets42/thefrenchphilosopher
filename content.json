@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "title": "Your Job Ticks Every Box. So Why Aren't You Happy?",
+      "url": "https://podcasts.apple.com/us/podcast/your-job-ticks-every-box-so-why-arent-you-happy/id1543657106?i=1000806307077",
+      "date": "2026-12-08",
+      "date_label": "DEC 2026",
+      "minutes": 5,
+      "blurb": "Your job ticks every box, yet something feels wrong. Is it you? In this episode, I explain why a checklist is the wrong way to judge a job, and share…",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/b9/13/06b91355-3a65-2ca1-98b5-0007eef94241/mza_8149517466047883734.jpg/600x600bb.jpg"
+    },
+    {
       "title": "Loneliness is killing us",
       "url": "https://podcasts.apple.com/us/podcast/63-loneliness-is-killing-us/id1543657106?i=1000803606649",
       "date": "2026-11-23",
@@ -17,18 +26,17 @@
       "minutes": 21,
       "blurb": "You're at a party. Someone hands you a drink and asks the most unavoidable question there is: so, what do you do? Notice what happens next. They…",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/b9/13/06b91355-3a65-2ca1-98b5-0007eef94241/mza_8149517466047883734.jpg/600x600bb.jpg"
-    },
-    {
-      "title": "How To Outsmart Your Resolutions With Strategy So That They Stick",
-      "url": "https://podcasts.apple.com/us/podcast/61-how-to-outsmart-your-resolutions-with-strategy-so/id1543657106?i=1000743361032",
-      "date": "2025-12-31",
-      "date_label": "DEC 2025",
-      "minutes": 6,
-      "blurb": "Here is the scene. You swear you will go running tomorrow. Tomorrow arrives. So does rain and a croissant. Suddenly, the morning jog turns into a…",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/06/b9/13/06b91355-3a65-2ca1-98b5-0007eef94241/mza_8149517466047883734.jpg/600x600bb.jpg"
     }
   ],
   "articles": [
+    {
+      "title": "Your Job Ticks Every Box. So Why Aren't You Happy?",
+      "url": "https://www.linkedin.com/pulse/your-job-ticks-every-box-so-why-arent-you-happy-stephanie-lehuger-sblte",
+      "date": "2026-10-28",
+      "date_label": "OCT 2026",
+      "image": "https://dms.licdn.com/playlist/vid/v2/D4D12AQFCXgL7qFiKLA/thumbnail-with-play-button-overlay-low/B4DaJTzWytKoCQ-/0/1796702302391?e=2147483647&v=beta&t=dN0GxXtrOyIY8hhd6JZMXetLYTSEQ86xakR5yiv_Jog",
+      "blurb": "Your job is great on paper. And yet, a little voice in your head keeps asking: \"Anyone would be happy with it."
+    },
     {
       "title": "Loneliness is killing us. That's not a metaphor, it's a statistic. And we call it Freedom.",
       "url": "https://www.linkedin.com/pulse/loneliness-killing-us-thats-metaphor-its-statistic-we-lehuger-eutae",
@@ -44,14 +52,6 @@
       "date_label": "SEP 2026",
       "image": "https://media.licdn.com/dms/image/v2/D4E12AQF1b2T0YVqrJg/article-cover_image-shrink_720_1280/B4EaCv_HrWHoAQ-/0/1789658959242?e=2147483647&v=beta&t=w3PYmmurGZR0dv61Zp0nQ8zx1JPhY4VDr3LHG_vfd1w",
       "blurb": "Say you're lying awake, trying to decide whether to stay with someone or leave them. You could ask AI, and it wouldn't disappoint: the psychology…"
-    },
-    {
-      "title": "The Dishes, the Cathedral, and the Quiet Guilt (2/3)",
-      "url": "https://www.linkedin.com/pulse/dishes-cathedral-quiet-guilt-23-stephanie-lehuger-xoehc",
-      "date": "2026-09-16",
-      "date_label": "SEP 2026",
-      "image": "https://media.licdn.com/dms/image/v2/D5612AQGcBdRZ4ILnKw/article-cover_image-shrink_720_1280/B56aCrrewNIwAQ-/0/1789586697651?e=2147483647&v=beta&t=vh-r_F9VFuBPSboR0RxA4qCWnZaL-Chi_ZJtwzjItTA",
-      "blurb": "There's a particular kind of tired that has nothing to do with effort. It's the tired of doing something, undoing it, and doing it again tomorrow."
     }
   ]
 }
